@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "first",
+    "name": "First",
+    "market": "UA",
+    "url": "https://uacasino.org/casino/first/"
+  },
+  {
+    "slug": "slots-city",
+    "name": "Slots City",
+    "market": "UA",
+    "url": "https://uacasino.org/casino/slots-city/"
+  },
+  {
+    "slug": "betking",
+    "name": "Betking",
+    "market": "UA",
+    "url": "https://uacasino.org/casino/betking/"
+  }
+]
